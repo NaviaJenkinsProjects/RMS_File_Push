@@ -1,0 +1,36 @@
+[30940:35584:0520/185320.115:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:202] No machine level policy manager exists.
+[12332:15640:0520/185320.655:VERBOSE1:components\viz\service\main\viz_main_impl.cc:85] VizNullHypothesis is disabled (not a warning)
+[17396:30484:0520/185320.704:INFO:third_party\webrtc\system_wrappers\source\cpu_info.cc:56] Available number of cores: 8
+[25284:14544:0520/185321.096:INFO:third_party\webrtc\system_wrappers\source\cpu_info.cc:56] Available number of cores: 8
+[17524:35428:0520/185321.315:INFO:third_party\webrtc\system_wrappers\source\cpu_info.cc:56] Available number of cores: 8
+[30512:20056:0520/185322.391:INFO:third_party\webrtc\system_wrappers\source\cpu_info.cc:56] Available number of cores: 8
+[31476:29292:0520/185322.724:WARNING:net\spdy\spdy_session.cc:2997] Received HEADERS for invalid stream 5
+[30940:35584:0520/185323.354:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/ (0)
+[30940:35584:0520/185323.354:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/ (0)
+[30940:35584:0520/185323.354:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/ (0)
+[30940:35584:0520/185330.802:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:5156
+[30940:35584:0520/185330.886:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:265059
+[30940:35584:0520/185331.552:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:883094
+[30940:35584:0520/185331.755:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:2200227
+[30940:35584:0520/185331.876:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:45157
+[30940:35584:0520/185332.614:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:2747169
+[30940:35584:0520/185333.892:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:4680
+[30940:35584:0520/185334.246:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:118577
+[30940:35584:0520/185334.679:WARNING:components\download\internal\background_service\controller_impl.cc:1187] Background download complete, client: 6, completion type: 0, file size:2992963
+[30940:35584:0520/185338.952:INFO:CONSOLE:112] "Refused to set unsafe header "User-Agent"", source: https://sftp.mcxindia.com/Common/Scripts/aw-2-6-4.js (112)
+[30940:35584:0520/185340.568:INFO:CONSOLE:0] "[DOM] Found 2 elements with non-unique id #IEJava: (More info: https://goo.gl/9p2vKq) %o %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185340.568:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185340.568:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185340.568:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185345.491:INFO:CONSOLE:0] "[DOM] Found 2 elements with non-unique id #IEJava: (More info: https://goo.gl/9p2vKq) %o %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185345.491:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185345.491:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185345.491:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.101:INFO:CONSOLE:0] "[DOM] Found 2 elements with non-unique id #IEJava: (More info: https://goo.gl/9p2vKq) %o %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.101:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.101:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.101:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.658:INFO:CONSOLE:0] "[DOM] Found 2 elements with non-unique id #IEJava: (More info: https://goo.gl/9p2vKq) %o %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.658:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.662:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)
+[30940:35584:0520/185406.662:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://sftp.mcxindia.com/Web%20Client/ListDir.htm (0)

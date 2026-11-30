@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="160.318" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="MCX Login Page" name="User Login to MCX" time="160.044">
+<system-out><![CDATA[
+Given User Launch The Url...................................................passed
+When User Send The "45345" Login ID.........................................passed
+And User Send The "Navia@321" Password......................................passed
+And User Click The Login button.............................................passed
+When User Navigate Home Page................................................passed
+And User Mouse Over and Click the "Common" Folder...........................passed
+And User Mouse Over and Click the "Daily Margin" Folder.....................passed
+And User Mouse Over and Click the Year Folder...............................passed
+And User Mouse Over and Click the Month Folder..............................passed
+And User Download the "Margin Detail Report" Current Date File..............passed
+And User Save The Margin File and Share To Server...........................passed
+Then Next Page Shown........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
